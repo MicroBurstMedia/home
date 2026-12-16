@@ -1798,14 +1798,15 @@ VERIFIED REVIEWS FEED STYLING
     <div id="chat-dropdown-area" style="padding: 0 15px 10px;">
         <select id="service-dropdown" onchange="handleDropdownSelect()" style="width: 100%; padding: 8px; border-radius: 8px; background: rgba(255,255,255,0.1); color: white; border: 1px solid var(--glass-border); outline: none;">
             <option value="">-- Select an Option --</option>
-            <option value="guide">Get Our No-Cost Guide</option>
-            <option value="portfolio">View Our Portfolio</option>
-            <option value="automation">Automation Systems</option>
-            <option value="schedule">Schedule a Consultation</option>
-            <option value="ebook">Acquire AI E-Book</option>
+            <option value="guide">Request Free Guide</option>
+            <option value="portfolio">View Portfolio</option>
+            <option value="automation">Test Workflows</option>
+            <option value="schedule">Schedule Consultation</option>
+            <option value="ebook">Purchase E-Book</option>
             <option value="network">Visit Business Network</option>
             <option value="contact">Speak with a Specialist</option>
             <option value="resources">Visit Resources Center</option>
+            <option value="presentation">View Presentation</option>
         </select>
     </div>
 
@@ -1931,7 +1932,7 @@ msgBox.innerHTML += `<div class="msg-user">${text}</div>`;
 input.value = '';
 
 const tempId = "waiting-" + Date.now();
-msgBox.innerHTML += `<div class="msg-ai" id="${tempId}"><i>Let me see what I can find in our database, just a moment...</i></div>`;
+msgBox.innerHTML += `<div class="msg-ai" id="${tempId}"><i>Let me see what I can find in our database. Allow 2-3 minutes, just a moment...</i></div>`;
 msgBox.scrollTop = msgBox.scrollHeight;
 
 try {
